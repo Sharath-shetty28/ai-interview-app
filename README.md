@@ -31,21 +31,6 @@ This application goes beyond a simple chatbot by providing topic-based question 
 
 ---
 
-## 📁 Project Structure
-
-ai-interview-app/
-│
-├── app.py
-│
-├── prompts/
-│ ├── question_prompt.py
-│ └── evaluation_prompt.py
-│
-├── requirements.txt
-├── README.md
-└── .env
-
-
 
 ---
 
